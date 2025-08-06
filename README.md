@@ -1,0 +1,2 @@
+# machine-powerup
+bootstrap.sh
